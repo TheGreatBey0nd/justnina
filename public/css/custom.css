@@ -1,0 +1,218 @@
+/* You can customize theme styles here */
+
+.header__logo-text {
+  font-family: "Jeffriana";
+  font-size: 2rem;
+  line-height: 1;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Jeffriana";
+  src: url("../jeffriana.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.rad-showcase__title,
+.about__title,
+.experience__title,
+.experience__section-title,
+.contact__section-title,
+.education__section-title,
+.testimonial__section-title,
+#portfolio h2,
+#portfolio h3 {
+  font-family: "Jeffriana";
+  font-weight: normal;
+}
+
+.rad-showcase .container h1 span.rad-showcase__title {
+  font-weight: normal;
+}
+
+.rad-showcase p.lead {
+  white-space: pre-line;
+}
+
+.rad-showcase.rad-showcase--index {
+  padding-top: 110px;
+}
+
+.contact__submit-button {
+  display: block;
+  margin-top: 0;
+}
+
+#about {
+  padding-top: 200px;
+  /* .pb-0 utility class uses !important, must be overridden explicitly */
+  padding-bottom: 20px !important;
+}
+
+.about__profile-picture {
+  --about-image-padding-right: 2rem;
+  padding-right: var(--about-image-padding-right);
+}
+
+.about__profile-picture img.image-left-overflow {
+  display: block;
+  margin-left: auto !important;
+  margin-right: auto;
+}
+
+@media (min-width: 1200px) {
+  .rad-showcase__bg {
+    right: calc((100vw - 1140px) / 2 - 24px);
+    margin-left: 10rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .rad-showcase__bg {
+    right: calc((100vw - 960px) / 2 - 24px);
+    margin-left: 10rem;
+  }
+}
+
+.rad-showcase > .container > .row:first-child > [class*="col-"] {
+  padding-right: 2rem;
+}
+
+/* swipebox docks prev/next arrows in a bottom bar by default; keep that bar always
+   in place so its transform doesn't shift the fixed-positioned arrows below */
+#swipebox-bottom-bar {
+  bottom: 0 !important;
+  transform: none !important;
+}
+
+/* swipebox.min.css loads after this stylesheet, so top/position need !important to win */
+#swipebox-prev,
+#swipebox-next {
+  position: fixed !important;
+  top: 50% !important;
+  float: none;
+  transform: translateY(-50%);
+}
+
+#swipebox-prev {
+  left: 20px;
+}
+
+#swipebox-next {
+  right: 20px;
+}
+
+#swipebox-description {
+  display: none !important;
+}
+
+.education {
+  position: relative;
+  overflow: hidden;
+  padding: 1.5rem 1.25rem;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  text-align: center;
+  align-items: center;
+}
+
+.education::before {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.education__logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.education > *:not(.education__logo) {
+  position: relative;
+  z-index: 1;
+}
+
+.education__title {
+  text-align: center;
+}
+
+.experience__audio audio {
+  width: 100%;
+  max-width: 320px;
+}
+
+.experience__buttons {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.experience__buttons .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  margin: 0;
+  text-align: center;
+}
+
+.experience__buttons--white .btn-primary {
+  color: #000;
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.experience__buttons--white .btn-primary:hover,
+.experience__buttons--white .btn-primary:focus {
+  color: #000;
+  background-color: #f0f0f0;
+  border-color: #f0f0f0;
+}
+
+.experience__buttons .btn i:first-child {
+  margin-right: 0.5rem;
+}
+
+.video-card {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.video-card video {
+  width: 100%;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  display: block;
+  background: #000;
+}
+
+@media (max-width: 767.98px) {
+  #portfolio .video-card video {
+    width: 100% !important;
+  }
+}
+
+.video-card h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.video-card p {
+  margin-bottom: 0;
+}

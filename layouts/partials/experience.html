@@ -1,0 +1,54 @@
+{{ if hugo.Data.homepage.experience.enable }}
+<section id="experience" class="section section--border-bottom rad-animation-group">
+    <div class="container">
+        <div class="row flex-column-reverse flex-md-row rad-fade-down">
+            <div class="col-12 col-sm-6 mt-5 mt-sm-0">
+                {{ $items := hugo.Data.homepage.experience.items }}
+                {{ range $index, $item := $items }}
+                {{ if eq $index 3 }}
+                <details class="experience__more">
+                    <summary class="btn btn-frameless experience__more-toggle">
+                        <span class="experience__more-label--collapsed">Weitere Hörproben anzeigen</span>
+                        <span class="experience__more-label--expanded">Weniger anzeigen</span>
+                    </summary>
+                {{ end }}
+                <div class="experience">
+                    <div class="experience__date">{{ $item.duration }}</div>
+                    <div class="experience__title">{{ $item.title }}</div>
+                    <div class="experience__company">{{ $item.company | safeHTML }}</div>
+                    {{ with $item.mp3 }}
+                    <div class="experience__audio mt-3">
+                        <audio controls preload="none">
+                            <source src="{{ . | absURL }}" type="audio/mpeg">
+                            Dein Browser unterstützt kein HTML5-Audio.
+                        </audio>
+                    </div>
+                    {{ end }}
+                </div>
+                {{ end }}
+                {{ if gt (len $items) 3 }}
+                </details>
+                {{ end }}
+            </div>
+            <div class="col-12 col-sm-6">
+                <h2 class="experience__section-title">{{ hugo.Data.homepage.experience.title }}</h2>
+                <p class="lead">
+                    {{ hugo.Data.homepage.experience.description }}
+                </p>
+                {{ $buttonBackground := default "black" hugo.Data.homepage.experience.buttonBackground }}
+                <div class="experience__buttons experience__buttons--{{ $buttonBackground }}">
+                    {{ range $index, $button := slice hugo.Data.homepage.experience.button hugo.Data.homepage.experience.button2 hugo.Data.homepage.experience.button3 hugo.Data.homepage.experience.button4 }}
+                        {{ if and $button (or (not (isset $button "enable")) $button.enable) }}
+                        <a href="{{ $button.URL | absURL }}" class="btn btn-frameless"
+                           target="_blank">
+                            <i class="{{ $button.icon }}"></i>
+                            {{ $button.btnText }}
+                        </a>
+                        {{ end }}
+                    {{ end }}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}

@@ -1,0 +1,75 @@
+baseURL = "https://thegreatbey0nd.github.io/quickstart/"
+locale = "en-us"
+theme = ["radity", "hugo-shortcode-gallery"]
+disableKinds = ["taxonomy", "term"]
+cleanDestinationDir = true
+
+# Gallery-Konfiguration
+[imaging.meta]
+  fields = ["**"]
+  sources = ["exif"]
+
+# Plugins
+[params.plugins]
+
+  # CSS Plugins
+  [[params.plugins.css]]
+  URL = "css/main.css"
+  [[params.plugins.css]]
+  URL = "css/rad-icons.css"
+  [[params.plugins.css]]
+  URL = "css/custom.css"
+
+  # JS Plugins
+  [[params.plugins.js]]
+  URL = "js/rad-animations.js"
+  [[params.plugins.js]]
+  URL = "js/sticky-header.js"
+  [[params.plugins.js]]
+  URL = "js/library/fontfaceobserver.js"
+
+
+# navigation
+[menu]
+
+  [[menu.header]]
+  name = "Über mich"
+  URL = "#about"
+  weight = 2
+
+  [[menu.header]]
+  name = "Musik"
+  URL = "#gallery"
+  weight = 3
+
+  [[menu.header]]
+  name = "Kontakt"
+  URL = "#contact"
+  weight = 4
+
+
+  [[menu.footer]]
+  name = "Impressum"
+  URL = "impressum/"
+  weight = 1
+
+  [[menu.footer]]
+  name = "Datenschutz"
+  URL = "datenschutz/"
+  weight = 2
+
+
+[params]
+
+  sections = ["showcase", "about", "gallery", "experience", "client-and-work", "education", "testimonial", "contact", "newsletter"]
+
+  [params.logo]
+    text1 = "Just"
+    text2 = "Nina"
+
+  [params.footer]
+      #copyright = "thegreatbey0nd"
+      [params.footer.radity_logo]
+      #  x = "img/logo.jpg"
+      #  _2x = "img/logo.jpg"
+      #  alt = "Design & Code - Radity"

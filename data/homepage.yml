@@ -1,0 +1,267 @@
+# homepage
+homepage:
+  head:
+    title: "Just Nina | Sängerin für Ihren Anlass"
+# showcase
+showcase:
+  enable: true
+  title: "Die Sängerin für Ihren Anlass"
+  #subtitle: "Hochzeitsängerin, Event Sängerin, Sängerin für Trauung, Sängerin für Hochzeit, Sängerin für Event, Sängerin für Firmenfeier, Sängerin für Geburtstag, Sängerin für Jubiläum, Sängerin für Taufe, Sängerin für Beerdigung"
+  #description: "I work at <a target='_blank' href='https://radity.com/'>Radity</a>, a software development company in Switzerland. And I am a Raditian. You get the idea where theme name comes from. Keep cool, stay in touch. You can download this theme from <a target='_blank' href='https://github.com/radity/raditian-free-hugo-theme'>github</a>."
+  description: |
+    Schön, dass du da bist!<br><br>
+    Ob kraftvoller Pop, gefühlvoller Soul, rockige Nummern oder zeitlose Klassiker – als vielseitige Sängerin bringe ich Musik mit Leidenschaft auf die Bühne.<br><br>
+    Mit jahrelanger Bühnenerfahrung und einem feinen Gespür für das Publikum sorge ich dafür, dass auch dein Event den richtigen Ton trifft.<br><br>
+    Von Gänsehaut-Momenten bei Hochzeiten bis hin zu energiegeladenen Live-Auftritten mit großartigen Bands oder auch kleineren Kombos, begleite ich auch deine ganz besonderen Augenblicke.<br><br>
+    Schau dich gerne um, hör rein und melde dich gern, wenn wir gemeinsam musikalische Erinnerungen schaffen wollen.
+  image:
+    alt: "Startbild Nina"
+    x: "img/nina-11.jpg"
+    _2x: "img/nina-11.jpg"
+  imageMobile:
+    alt: "Startbild Nina"
+    x: "img/nina-11.jpg"
+
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Kontakt"
+    URL: "#contact"
+
+  socialLinks:
+    - icon: "instagram"
+      URL: "https://www.instagram.com/justnina_saengerin_sh"
+
+# about
+about:
+  enable: true
+  title: "Wer bin ich?"
+  content: "Hallo, ich bin Nina!<br><br>
+    Wenn ich nicht gerade beruflich als Sportwissenschaftlerin Menschen in Bewegung bringe, schlägt mein Herz für die Musik. Seit meiner Studienzeit stehe ich mit Begeisterung als Cover-Sängerin auf der Bühne.<br><br>
+    Ob kraftvolle Rock-Röhre oder gefühlvolle Soul-Stimme: Ich bringe jede Menge Bühnenerfahrung, Taktgefühl und vor allem Herzblut mit.<br><br>
+    Ich freue mich darauf, auch dein Event mit dem passenden Ton zu bereichern!"
+  button:
+    enable: false
+    icon: "icon-smile-fill"
+    btnText: "About Me"
+    URL: "https://www.linkedin.com/company/radity/"
+  image:
+    x: "img/nina-10.jpg"
+    _2x: "img/nina-10.jpg"
+
+# education
+education:
+  enable: true
+  title: "Netzwerk und Herzensempfehlungen"
+  items:
+    - university: "Hochzeitssängerin"
+      #year: "2012-2017"
+      degree: "Hochzeitssänger & Bands in Eurer Region finden!</br><a href=\"https://www.hochzeitssaengerin.org\" target=\"_blank\" rel=\"noopener noreferrer\">Hochzeitssängerin</a>"
+      logo: "img/logo-hochzeitssaenger.png"
+
+    - university: "DJ Dennis Petersen"
+      #year: "2009-2012"
+      degree: "Der Mann für alle Fälle <br/><a href=\"https://top-dj-kiel.de\" target=\"_blank\" rel=\"noopener noreferrer\">top-dj-kiel.de</a>"
+      logo: "img/logo-top-dj.jpg"
+
+    - university: "Florale Konzepte & Eventdesign"
+      #year: "2009-2012"
+      degree: "stimmig - persönlich - durchdacht<br/><a href=\"https://www.noeundeve-eventdekoration.de\" target=\"_blank\" rel=\"noopener noreferrer\">noeundeve-eventdekoration.de</a>"
+      logo: "img/logo-flora2.jpg"
+
+# experience
+experience:
+  enable: true
+  title: "Hörproben & mehr"
+  description: "Hier kannst du mich live erleben. Ich singe auf Hochzeiten, Taufen, Geburtstagen, Jubiläen, Firmenfeiern und Beerdigungen. Ich singe auf Deutsch, Englisch und Italienisch. Ich freue mich auf Ihre Anfrage."
+  buttonBackground: "white"
+  button:
+    enable: true
+    icon: "icon-profile-fill"
+    btnText: " Hochzeit "
+    URL: "songs-hochzeit.pdf"
+  button2:
+    enable: true
+    icon: "icon-profile-fill"
+    btnText: " Empfang "
+    URL: "songs-empfang.pdf"
+  button3:
+    enable: true
+    icon: "icon-profile-fill"
+    btnText: " Taufe "
+    URL: "songs-taufe.pdf"
+  button4:
+    enable: true
+    icon: "icon-profile-fill"
+    btnText: " Abschied "
+    URL: "songs-abschied.pdf"
+    
+
+  items:
+    # - title: "Kieler Woche"
+    #   company: 'abc <a href="https://www.kieler-woche.de/" target="_blank" rel="noopener noreferrer">Kieler Woche</a>'
+    #   duration: "27. Juni 2024"
+    #   mp3: "/audio/kieler-woche.mp3"
+
+    - title: "Empire State of Mind"
+      company: "Alicia Keys"
+      # duration: "16.07.-18.07.2024"
+      mp3: "audio/empire.mp3"
+
+    - title: "You´ve Got a Friend"
+      company: "Carole King"
+      # duration: "16.07.-18.07.2024"
+      mp3: "audio/friend.mp3"
+
+    - title: "Faraway Voice"
+      company: "Katy Melua"
+      # duration: "16.07.-18.07.2024"
+      mp3: "audio/faraway.mp3"
+
+    - title: "All of Me"
+      company: "John Legend"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/allofme.mp3"
+
+    - title: "Luftballon"
+      company: "Helene Fischer"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/luftballon-2.wav"
+
+    - title: "Der Ewige Kreis"
+      company: "König der Löwen"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/derewigekreis-2.wav"
+
+    - title: "Wir wünschen Dir Liebe"
+      company: "Sunny Dale"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/wirwuenschendirliebe-2.wav"
+
+    - title: "Seite an Seite"
+      company: "Christina Stürmer"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/seiteanseite-2.wav"
+
+    - title: "Can´t Hurry Love"
+      company: "The Supremes"
+      # duration: "Jun 2009 - Mar 2010"
+      mp3: "audio/canthurrylove-2.wav"
+
+
+# Client & Work
+client_and_work:
+  title: "Videos"
+  enable: true
+
+  videos:
+    - title: "Kieler Woche"
+      description: "Kieler Woche mit den Nordenhelden"
+      src: "video/kiwo-3.mp4"
+      poster: "video/kiwo-3.png"
+      width: "50%"
+      height: "auto"
+      is_even: false
+    - title: "Magic 25"
+      description: "Magic 25 Auftritt."
+      src: "video/magic-1.mp4"
+      poster: "video/magic-1.png"
+      width: "50%"
+      height: "auto"
+      is_even: true
+    - # title: "Magic 25"
+      # description: "Magic 25 Auftritt."
+      src: "video/magic-2.mp4"
+      poster: "video/magic-2.png"
+      width: "50%"
+      height: "auto"
+      is_even: true
+    - title: "Orchester MZAD"
+      description: "Konzert mit dem MZAD Orchester"
+      src: "video/mzad-3.mp4"
+      poster: "video/mzad-3.png"
+      width: "100%"
+      height: "auto"
+      is_even: false
+    - #title: "Orchester MZAD"
+      #description: "Auftritt mit dem Orchester MZAD."
+      src: "video/mzad-4.mp4"
+      poster: "video/mzad-4.png"
+      width: "100%"
+      height: "auto"
+      is_even: false
+    - title: "Duo"
+      description: "Duo mit Bolenne"
+      src: "video/duo-1.mp4"
+      poster: "video/duo-1.png"
+      width: "100%"
+      height: "auto"
+      is_even: true
+  # clients:
+  #   - logo:
+  #       x: "img/logo-hochzeitssaenger.png"
+  #       _2x: "img/logo-hochzeitssaenger-mobile.png"
+  #     alt: "Asgardia"
+
+
+  # works:
+  #   - title: "Radity Finance - UI Kit"
+  #     description: "We have been receiving a lot of requests for a Finance Kit recently due to the popularity of Fintech."
+  #     button:
+  #       icon: "icon-arrow-right"
+  #       btnText: "Case Study"
+  #       URL: "#"
+  #     image:
+  #       x: "img/works/radity-finance.jpg"
+  #       _2x: "img/works/radity-finance@2x.jpg"
+  #     is_even: true
+
+# testimonial
+testimonial:
+  enable: true
+  title: "Was mein Publikum sagt ..."
+  items:
+    - name: "Daniel Jordan"
+      position: "Phonet, CEO"
+      content: "Cold calling can be a great way to generate quality leads. You get to speak to the gatekeepers and stakeholders, and you get a great insight into their requirements and influences. But cold calling is an art-form. It can be daunting, it’s always a lot of work, and you always need to make a good impression."
+      image:
+        x: "img/testimonials/daniel-jordan.jpg"
+        _2x: "img/testimonials/daniel-jordan@2x.jpg"
+
+    - name: "Jonathan Peters"
+      position: "Textic, CEO"
+      content: "Whether you or your loved one is encountering the natural decrease in mobility that occurs with the passing of time, or deals with an illness-related lack of physical agility, a stair lift can be the ideal way to put you in charge of your home again. Regardless of the shape or make of your living accommodation."
+      image:
+        x: "img/testimonials/jonathan-peters.jpg"
+        _2x: "img/testimonials/jonathan-peters@2x.jpg"
+
+    - name: "Antonio Willis"
+      position: "Cyberse, CEO"
+      content: "In this digital generation where information can be easily obtained within seconds, business cards still have retained their importance in the achievement of increased business exposure and business sales. If your business already has a bunch of printed cards distributed to a number of potential customers and yet."
+      image:
+        x: "img/testimonials/antonio-willis.jpg"
+        _2x: "img/testimonials/antonio-willis@2x.jpg"
+
+# contact
+contact:
+  enable: true
+  title: "Kontakt"
+  form:
+    method: "POST"
+    action: "https://formspree.io/f/mwlberyw"
+    full_name: "Name"
+    email: "Email Address"
+    message: "Deine Nachricht"
+  email:
+    title: "Oder direkt per E-Mail"
+    email: '<a href="mailto:kontakt@justnina.de">kontakt@justnina.de</a>'
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Senden"
+
+# newsletter
+newsletter:
+  enable: false
+  title: "Newsletter subscription"
+  success_message: "Successfully subscribed"
+  error_message: "Error while subscribing."
+  note: "We'll never share your email with anyone else."
