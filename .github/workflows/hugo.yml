@@ -8,12 +8,17 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           submodules: 'recursive'   # klont alle Submodule (rekursiv)
           fetch-depth: 0            # optional, nützlich wenn Tags/History gebraucht werden
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
@@ -22,7 +27,7 @@ jobs:
           extended: true
 
       - name: Build site
-        run: hugo --minify -D
+        run: hugo --minify
 
       - name: Upload artifact for GitHub Pages
         uses: actions/upload-pages-artifact@v4
@@ -36,6 +41,10 @@ jobs:
       contents: read
       pages: write
       id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
