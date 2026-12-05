@@ -1,4 +1,4 @@
-baseURL = "https://justnina.de/"
+baseURL = "https://justnina-saengerin.github.io/justnina/"
 locale = "de-DE"
 defaultContentLanguage = "de"
 theme = ["radity", "hugo-shortcode-gallery"]
